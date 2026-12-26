@@ -5,7 +5,7 @@
 # parity CASE  — yup-dirname must produce byte-identical output to GNU `dirname`.
 # assert WANT  — yup-dirname must produce WANT exactly (used where yup-dirname
 #                diverges from GNU by design; see cmd-dirname COMPATIBILITY.md).
-set -eu
+set -o errexit -o nounset
 
 fails=0
 
